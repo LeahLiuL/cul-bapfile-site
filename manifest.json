@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28 23:07:47",
+ "generated_at": "2026-11-29 23:05:35",
  "base_cols": [
   "vvd",
   "lane",
@@ -671,6 +671,7 @@
   "JSCU",
   "JSRU",
   "JSSU",
+  "JSUU",
   "JTAU",
   "JTCU",
   "JTEU",
@@ -1838,6 +1839,7 @@
   "JSCU": "data/cont/JSCU.json.gz",
   "JSRU": "data/cont/JSRU.json.gz",
   "JSSU": "data/cont/JSSU.json.gz",
+  "JSUU": "data/cont/JSUU.json.gz",
   "JTAU": "data/cont/JTAU.json.gz",
   "JTCU": "data/cont/JTCU.json.gz",
   "JTEU": "data/cont/JTEU.json.gz",
@@ -2530,6 +2532,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 469189,
- "total_rows": 1550348
+ "total_containers": 469728,
+ "total_rows": 1553460
 }
