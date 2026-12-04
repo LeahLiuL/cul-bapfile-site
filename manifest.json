@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-03 23:06:21",
+ "generated_at": "2026-12-04 23:03:50",
  "base_cols": [
   "vvd",
   "lane",
@@ -888,6 +888,7 @@
   "ONLU",
   "OOCU",
   "OOLU",
+  "OOTU",
   "OPDU",
   "ORCU",
   "OSGU",
@@ -2058,6 +2059,7 @@
   "ONLU": "data/cont/ONLU.json.gz",
   "OOCU": "data/cont/OOCU.json.gz",
   "OOLU": "data/cont/OOLU.json.gz",
+  "OOTU": "data/cont/OOTU.json.gz",
   "OPDU": "data/cont/OPDU.json.gz",
   "ORCU": "data/cont/ORCU.json.gz",
   "OSGU": "data/cont/OSGU.json.gz",
@@ -2536,6 +2538,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 473153,
- "total_rows": 1576970
+ "total_containers": 474962,
+ "total_rows": 1584572
 }
