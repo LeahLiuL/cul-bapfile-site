@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05 23:06:22",
+ "generated_at": "2026-12-06 23:03:57",
  "base_cols": [
   "vvd",
   "lane",
@@ -594,6 +594,7 @@
   "HRSU",
   "HRZU",
   "HSDU",
+  "HSHU",
   "HSIU",
   "HSLU",
   "HSSU",
@@ -1085,6 +1086,7 @@
   "STXU",
   "SUDU",
   "SULU",
+  "SUTU",
   "SUZU",
   "SVWU",
   "SWAU",
@@ -1774,6 +1776,7 @@
   "HRSU": "data/cont/HRSU.json.gz",
   "HRZU": "data/cont/HRZU.json.gz",
   "HSDU": "data/cont/HSDU.json.gz",
+  "HSHU": "data/cont/HSHU.json.gz",
   "HSIU": "data/cont/HSIU.json.gz",
   "HSLU": "data/cont/HSLU.json.gz",
   "HSSU": "data/cont/HSSU.json.gz",
@@ -2265,6 +2268,7 @@
   "STXU": "data/cont/STXU.json.gz",
   "SUDU": "data/cont/SUDU.json.gz",
   "SULU": "data/cont/SULU.json.gz",
+  "SUTU": "data/cont/SUTU.json.gz",
   "SUZU": "data/cont/SUZU.json.gz",
   "SVWU": "data/cont/SVWU.json.gz",
   "SWAU": "data/cont/SWAU.json.gz",
@@ -2556,6 +2560,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 476007,
- "total_rows": 1591550
+ "total_containers": 477127,
+ "total_rows": 1594973
 }
