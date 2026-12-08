@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07 23:07:00",
+ "generated_at": "2026-12-08 23:04:03",
  "base_cols": [
   "vvd",
   "lane",
@@ -228,6 +228,7 @@
   "BMOU",
   "BMPU",
   "BMSU",
+  "BNGU",
   "BOTU",
   "BPIU",
   "BPNU",
@@ -1235,6 +1236,8 @@
   "WCTU",
   "WEDU",
   "WFHU",
+  "WFLU",
+  "WFTU",
   "WGSU",
   "WHLU",
   "WHSU",
@@ -1260,6 +1263,7 @@
   "XAXU",
   "XFVU",
   "XHCU",
+  "XHTU",
   "XINU",
   "XJZU",
   "XLNU",
@@ -1272,6 +1276,7 @@
   "XXXU",
   "XXXX",
   "XYCU",
+  "XYIU",
   "XYJU",
   "XYLU",
   "XYWU",
@@ -1411,6 +1416,7 @@
   "BMOU": "data/cont/BMOU.json.gz",
   "BMPU": "data/cont/BMPU.json.gz",
   "BMSU": "data/cont/BMSU.json.gz",
+  "BNGU": "data/cont/BNGU.json.gz",
   "BOTU": "data/cont/BOTU.json.gz",
   "BPIU": "data/cont/BPIU.json.gz",
   "BPNU": "data/cont/BPNU.json.gz",
@@ -2418,6 +2424,8 @@
   "WCTU": "data/cont/WCTU.json.gz",
   "WEDU": "data/cont/WEDU.json.gz",
   "WFHU": "data/cont/WFHU.json.gz",
+  "WFLU": "data/cont/WFLU.json.gz",
+  "WFTU": "data/cont/WFTU.json.gz",
   "WGSU": "data/cont/WGSU.json.gz",
   "WHLU": "data/cont/WHLU.json.gz",
   "WHSU": "data/cont/WHSU.json.gz",
@@ -2443,6 +2451,7 @@
   "XAXU": "data/cont/XAXU.json.gz",
   "XFVU": "data/cont/XFVU.json.gz",
   "XHCU": "data/cont/XHCU.json.gz",
+  "XHTU": "data/cont/XHTU.json.gz",
   "XINU": "data/cont/XINU.json.gz",
   "XJZU": "data/cont/XJZU.json.gz",
   "XLNU": "data/cont/XLNU.json.gz",
@@ -2455,6 +2464,7 @@
   "XXXU": "data/cont/XXXU.json.gz",
   "XXXX": "data/cont/XXXX.json.gz",
   "XYCU": "data/cont/XYCU.json.gz",
+  "XYIU": "data/cont/XYIU.json.gz",
   "XYJU": "data/cont/XYJU.json.gz",
   "XYLU": "data/cont/XYLU.json.gz",
   "XYWU": "data/cont/XYWU.json.gz",
@@ -2562,6 +2572,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 477660,
- "total_rows": 1600416
+ "total_containers": 478125,
+ "total_rows": 1603925
 }
