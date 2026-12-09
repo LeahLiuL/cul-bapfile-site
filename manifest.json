@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08 23:06:37",
+ "generated_at": "2026-12-09 23:03:39",
  "base_cols": [
   "vvd",
   "lane",
@@ -824,6 +824,7 @@
   "MTNU",
   "MTPU",
   "MTSU",
+  "MUHU",
   "MUKU",
   "MURU",
   "MUSU",
@@ -1188,6 +1189,7 @@
   "TXTU",
   "TYLU",
   "TYMU",
+  "TYNU",
   "UACU",
   "UAEU",
   "UAFU",
@@ -2012,6 +2014,7 @@
   "MTNU": "data/cont/MTNU.json.gz",
   "MTPU": "data/cont/MTPU.json.gz",
   "MTSU": "data/cont/MTSU.json.gz",
+  "MUHU": "data/cont/MUHU.json.gz",
   "MUKU": "data/cont/MUKU.json.gz",
   "MURU": "data/cont/MURU.json.gz",
   "MUSU": "data/cont/MUSU.json.gz",
@@ -2376,6 +2379,7 @@
   "TXTU": "data/cont/TXTU.json.gz",
   "TYLU": "data/cont/TYLU.json.gz",
   "TYMU": "data/cont/TYMU.json.gz",
+  "TYNU": "data/cont/TYNU.json.gz",
   "UACU": "data/cont/UACU.json.gz",
   "UAEU": "data/cont/UAEU.json.gz",
   "UAFU": "data/cont/UAFU.json.gz",
@@ -2572,6 +2576,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 478125,
- "total_rows": 1603925
+ "total_containers": 481444,
+ "total_rows": 1609915
 }
