@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14 23:05:24",
+ "generated_at": "2026-12-15 23:04:16",
  "base_cols": [
   "vvd",
   "lane",
@@ -800,6 +800,7 @@
   "MMLU",
   "MMSU",
   "MNBU",
+  "MNJU",
   "MOAU",
   "MODU",
   "MOEU",
@@ -1997,6 +1998,7 @@
   "MMLU": "data/cont/MMLU.json.gz",
   "MMSU": "data/cont/MMSU.json.gz",
   "MNBU": "data/cont/MNBU.json.gz",
+  "MNJU": "data/cont/MNJU.json.gz",
   "MOAU": "data/cont/MOAU.json.gz",
   "MODU": "data/cont/MODU.json.gz",
   "MOEU": "data/cont/MOEU.json.gz",
@@ -2592,6 +2594,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 486041,
- "total_rows": 1627616
+ "total_containers": 489055,
+ "total_rows": 1637592
 }
