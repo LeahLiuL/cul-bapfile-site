@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18 23:08:45",
+ "generated_at": "2026-12-19 23:05:04",
  "base_cols": [
   "vvd",
   "lane",
@@ -103,6 +103,7 @@
   "JSM",
   "KCI",
   "KHX",
+  "KKS",
   "LHT",
   "ME1",
   "ME3",
@@ -629,6 +630,7 @@
   "ICOU",
   "ICSU",
   "ICUU",
+  "IFLU",
   "IGMU",
   "IHOU",
   "IKMU",
@@ -1829,6 +1831,7 @@
   "ICOU": "data/cont/ICOU.json.gz",
   "ICSU": "data/cont/ICSU.json.gz",
   "ICUU": "data/cont/ICUU.json.gz",
+  "IFLU": "data/cont/IFLU.json.gz",
   "IGMU": "data/cont/IGMU.json.gz",
   "IHOU": "data/cont/IHOU.json.gz",
   "IKMU": "data/cont/IKMU.json.gz",
@@ -2568,6 +2571,7 @@
   "JSM": "data/lane/JSM.json.gz",
   "KCI": "data/lane/KCI.json.gz",
   "KHX": "data/lane/KHX.json.gz",
+  "KKS": "data/lane/KKS.json.gz",
   "LHT": "data/lane/LHT.json.gz",
   "ME1": "data/lane/ME1.json.gz",
   "ME3": "data/lane/ME3.json.gz",
@@ -2598,6 +2602,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 491982,
- "total_rows": 1655865
+ "total_containers": 493040,
+ "total_rows": 1659200
 }
