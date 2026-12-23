@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22 23:06:00",
+ "generated_at": "2026-12-23 23:05:05",
  "base_cols": [
   "vvd",
   "lane",
@@ -866,6 +866,7 @@
   "NMRU",
   "NMTU",
   "NOKU",
+  "NOLU",
   "NONE",
   "NONU",
   "NOWU",
@@ -962,6 +963,7 @@
   "PRJU",
   "PRKU",
   "PRSU",
+  "PRXU",
   "PSGU",
   "PSLU",
   "PSOU",
@@ -2072,6 +2074,7 @@
   "NMRU": "data/cont/NMRU.json.gz",
   "NMTU": "data/cont/NMTU.json.gz",
   "NOKU": "data/cont/NOKU.json.gz",
+  "NOLU": "data/cont/NOLU.json.gz",
   "NONE": "data/cont/NONE.json.gz",
   "NONU": "data/cont/NONU.json.gz",
   "NOWU": "data/cont/NOWU.json.gz",
@@ -2168,6 +2171,7 @@
   "PRJU": "data/cont/PRJU.json.gz",
   "PRKU": "data/cont/PRKU.json.gz",
   "PRSU": "data/cont/PRSU.json.gz",
+  "PRXU": "data/cont/PRXU.json.gz",
   "PSGU": "data/cont/PSGU.json.gz",
   "PSLU": "data/cont/PSLU.json.gz",
   "PSOU": "data/cont/PSOU.json.gz",
@@ -2612,6 +2616,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 496614,
- "total_rows": 1675060
+ "total_containers": 497314,
+ "total_rows": 1679119
 }
