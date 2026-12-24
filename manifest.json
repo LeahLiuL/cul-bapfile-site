@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23 23:05:05",
+ "generated_at": "2026-12-24 23:05:18",
  "base_cols": [
   "vvd",
   "lane",
@@ -2616,6 +2616,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 497314,
- "total_rows": 1679119
+ "total_containers": 497900,
+ "total_rows": 1682232
 }
