@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24 23:05:18",
+ "generated_at": "2026-12-25 23:05:08",
  "base_cols": [
   "vvd",
   "lane",
@@ -99,6 +99,7 @@
   "IMR",
   "IQH",
   "JCT",
+  "JIM",
   "JPS",
   "JSM",
   "KCI",
@@ -547,6 +548,7 @@
   "GSTU",
   "GSZU",
   "GTLU",
+  "GTNU",
   "GTSU",
   "GULU",
   "GVCU",
@@ -1106,6 +1108,7 @@
   "STXU",
   "SUDU",
   "SULU",
+  "SUMU",
   "SUTU",
   "SUZU",
   "SVWU",
@@ -1755,6 +1758,7 @@
   "GSTU": "data/cont/GSTU.json.gz",
   "GSZU": "data/cont/GSZU.json.gz",
   "GTLU": "data/cont/GTLU.json.gz",
+  "GTNU": "data/cont/GTNU.json.gz",
   "GTSU": "data/cont/GTSU.json.gz",
   "GULU": "data/cont/GULU.json.gz",
   "GVCU": "data/cont/GVCU.json.gz",
@@ -2314,6 +2318,7 @@
   "STXU": "data/cont/STXU.json.gz",
   "SUDU": "data/cont/SUDU.json.gz",
   "SULU": "data/cont/SULU.json.gz",
+  "SUMU": "data/cont/SUMU.json.gz",
   "SUTU": "data/cont/SUTU.json.gz",
   "SUZU": "data/cont/SUZU.json.gz",
   "SVWU": "data/cont/SVWU.json.gz",
@@ -2581,6 +2586,7 @@
   "IMR": "data/lane/IMR.json.gz",
   "IQH": "data/lane/IQH.json.gz",
   "JCT": "data/lane/JCT.json.gz",
+  "JIM": "data/lane/JIM.json.gz",
   "JPS": "data/lane/JPS.json.gz",
   "JSM": "data/lane/JSM.json.gz",
   "KCI": "data/lane/KCI.json.gz",
@@ -2616,6 +2622,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 497900,
- "total_rows": 1682232
+ "total_containers": 502385,
+ "total_rows": 1693486
 }
