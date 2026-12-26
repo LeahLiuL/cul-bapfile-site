@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25 23:08:49",
+ "generated_at": "2026-12-26 23:05:16",
  "base_cols": [
   "vvd",
   "lane",
@@ -1051,6 +1051,7 @@
   "SHPU",
   "SHSU",
   "SICU",
+  "SIFU",
   "SIKU",
   "SILU",
   "SIMU",
@@ -2261,6 +2262,7 @@
   "SHPU": "data/cont/SHPU.json.gz",
   "SHSU": "data/cont/SHSU.json.gz",
   "SICU": "data/cont/SICU.json.gz",
+  "SIFU": "data/cont/SIFU.json.gz",
   "SIKU": "data/cont/SIKU.json.gz",
   "SILU": "data/cont/SILU.json.gz",
   "SIMU": "data/cont/SIMU.json.gz",
@@ -2622,6 +2624,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 502385,
- "total_rows": 1693486
+ "total_containers": 502979,
+ "total_rows": 1699784
 }
