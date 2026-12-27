@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26 23:05:16",
+ "generated_at": "2026-12-27 23:05:23",
  "base_cols": [
   "vvd",
   "lane",
@@ -236,6 +236,7 @@
   "BNGU",
   "BOTU",
   "BPIU",
+  "BPLU",
   "BPNU",
   "BPTU",
   "BRFU",
@@ -255,6 +256,7 @@
   "BURU",
   "BWIU",
   "BWLU",
+  "BWRU",
   "BXAU",
   "BXBU",
   "CAAU",
@@ -1066,6 +1068,7 @@
   "SKRU",
   "SKSU",
   "SKYU",
+  "SLBU",
   "SLCU",
   "SLDU",
   "SLEU",
@@ -1447,6 +1450,7 @@
   "BNGU": "data/cont/BNGU.json.gz",
   "BOTU": "data/cont/BOTU.json.gz",
   "BPIU": "data/cont/BPIU.json.gz",
+  "BPLU": "data/cont/BPLU.json.gz",
   "BPNU": "data/cont/BPNU.json.gz",
   "BPTU": "data/cont/BPTU.json.gz",
   "BRFU": "data/cont/BRFU.json.gz",
@@ -1466,6 +1470,7 @@
   "BURU": "data/cont/BURU.json.gz",
   "BWIU": "data/cont/BWIU.json.gz",
   "BWLU": "data/cont/BWLU.json.gz",
+  "BWRU": "data/cont/BWRU.json.gz",
   "BXAU": "data/cont/BXAU.json.gz",
   "BXBU": "data/cont/BXBU.json.gz",
   "CAAU": "data/cont/CAAU.json.gz",
@@ -2277,6 +2282,7 @@
   "SKRU": "data/cont/SKRU.json.gz",
   "SKSU": "data/cont/SKSU.json.gz",
   "SKYU": "data/cont/SKYU.json.gz",
+  "SLBU": "data/cont/SLBU.json.gz",
   "SLCU": "data/cont/SLCU.json.gz",
   "SLDU": "data/cont/SLDU.json.gz",
   "SLEU": "data/cont/SLEU.json.gz",
@@ -2624,6 +2630,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 502979,
- "total_rows": 1699784
+ "total_containers": 503797,
+ "total_rows": 1703121
 }
