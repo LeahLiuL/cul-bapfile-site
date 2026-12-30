@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29 23:08:32",
+ "generated_at": "2026-12-30 23:05:13",
  "base_cols": [
   "vvd",
   "lane",
@@ -78,7 +78,8 @@
   "2026-10",
   "2026-11",
   "2026-12",
-  "2027-01"
+  "2027-01",
+  "2027-02"
  ],
  "lanes": [
   "AM1",
@@ -2585,7 +2586,8 @@
   "2026-10": "data/month/2026-10.json.gz",
   "2026-11": "data/month/2026-11.json.gz",
   "2026-12": "data/month/2026-12.json.gz",
-  "2027-01": "data/month/2027-01.json.gz"
+  "2027-01": "data/month/2027-01.json.gz",
+  "2027-02": "data/month/2027-02.json.gz"
  },
  "lane_files": {
   "AM1": "data/lane/AM1.json.gz",
@@ -2642,6 +2644,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 506215,
- "total_rows": 1720305
+ "total_containers": 507084,
+ "total_rows": 1727585
 }
