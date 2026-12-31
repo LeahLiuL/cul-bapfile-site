@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30 23:08:22",
+ "generated_at": "2026-12-31 23:06:35",
  "base_cols": [
   "vvd",
   "lane",
@@ -1226,6 +1226,7 @@
   "UACU",
   "UAEU",
   "UAFU",
+  "UCLU",
   "UESU",
   "UETU",
   "UFCU",
@@ -2446,6 +2447,7 @@
   "UACU": "data/cont/UACU.json.gz",
   "UAEU": "data/cont/UAEU.json.gz",
   "UAFU": "data/cont/UAFU.json.gz",
+  "UCLU": "data/cont/UCLU.json.gz",
   "UESU": "data/cont/UESU.json.gz",
   "UETU": "data/cont/UETU.json.gz",
   "UFCU": "data/cont/UFCU.json.gz",
@@ -2644,6 +2646,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 507084,
- "total_rows": 1727585
+ "total_containers": 509323,
+ "total_rows": 1741557
 }
