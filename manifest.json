@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31 23:09:43",
+ "generated_at": "2027-01-01 23:04:48",
  "base_cols": [
   "vvd",
   "lane",
@@ -1100,6 +1100,7 @@
   "SNRU",
   "SNTU",
   "SOCU",
+  "SOEU",
   "SPNU",
   "SPRU",
   "SPSU",
@@ -2321,6 +2322,7 @@
   "SNRU": "data/cont/SNRU.json.gz",
   "SNTU": "data/cont/SNTU.json.gz",
   "SOCU": "data/cont/SOCU.json.gz",
+  "SOEU": "data/cont/SOEU.json.gz",
   "SPNU": "data/cont/SPNU.json.gz",
   "SPRU": "data/cont/SPRU.json.gz",
   "SPSU": "data/cont/SPSU.json.gz",
@@ -2646,6 +2648,6 @@
   "SVP": "data/lane/SVP.json.gz",
   "WAT": "data/lane/WAT.json.gz"
  },
- "total_containers": 509323,
- "total_rows": 1741557
+ "total_containers": 509981,
+ "total_rows": 1747139
 }
